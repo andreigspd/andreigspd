@@ -9,7 +9,7 @@ algorithms, and I'm looking for a software engineering internship.
 ## About
 
 - Studying Computer Science at UAIC, Faculty of Computer Science.
-- Comfortable in C, C++, Python, and JavaScript.
+- Comfortable in C, C++, Python.
 - Volunteer in the External Relations department of ASII (Iași CS students' association).
 - Languages: Romanian (native), English (C1), German (A2).
 
